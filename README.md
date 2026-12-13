@@ -25,6 +25,15 @@ Easy French Phrase Book [here](https://archive.org/details/36.EasyFrenchPhraseBo
 
 ## Websites
 
+[Daily routine in French (A1)](https://getparle.app/french-speaking-course/daily-routine/) – Free browser lesson with audio and English meanings. Try this with a partner:
+
+- **A:** Tu te lèves à quelle heure ?
+- **B:** Je me lève à sept heures. Et toi ?
+- **A:** Moi, je me lève à huit heures.
+- **B:** Et ensuite, qu’est-ce que tu fais ?
+- **A:** Je prends mon petit-déjeuner.
+
+Who gets up earlier? B does. Now swap roles, choose two new times and change the last action (for example, *Je prends une douche*). Listen for your partner’s time and say who gets up earlier.
 
 
 ## SubReddits
