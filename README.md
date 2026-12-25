@@ -52,6 +52,8 @@ Who gets up earlier? B does. Now swap roles, choose two new times and change the
 
 ## Android/IOS app
 
+[Lingo Arena](https://lingo-arena.com) – French learning app (CEFR A1–C2, also supports English and Japanese) with level-matched vocabulary and grammar practice, explanations for every question, listening, speaking, reading, and writing exercises, and real-time AI conversation with corrections. Available on web, iOS, and [Android](https://lingo-arena.com).
+
 
 ## Software
 
