@@ -35,6 +35,16 @@ Easy French Phrase Book [here](https://archive.org/details/36.EasyFrenchPhraseBo
 
 Who gets up earlier? B does. Now swap roles, choose two new times and change the last action (for example, *Je prends une douche*). Listen for your partner’s time and say who gets up earlier.
 
+[Asking about a room in Lyon (A2–B1)](https://jason-shen2.github.io/catcasa-rental-data/fle-logement/) – A free CatCasa lesson with a printable role play and answers. Try this short version first. A wants to rent a room. B knows what the price covers.
+
+- **A:** Les 480 euros, c’est pour la chambre ou pour tout l’appartement ?
+- **B:** Pour la chambre. L’eau et le chauffage sont compris.
+- **A:** Et l’électricité, c’est en plus ?
+- **B:** Oui, il faut ajouter 28 euros par mois.
+- **A:** D’accord. Est-ce que l’accès à Internet est compris ?
+
+Which cost is still unknown? B picks a price for internet and answers. A repeats the monthly total in French. Swap roles and change which bill is included.
+
 
 ## SubReddits
 
