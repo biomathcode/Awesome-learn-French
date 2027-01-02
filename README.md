@@ -51,6 +51,7 @@ Who gets up earlier? B does. Now swap roles, choose two new times and change the
 
 
 ## Android/IOS app
+- [Beeblio](https://beebl.io/) – Reader for French learners that generates stories, dialogues and articles built around words you already know, with a few new ones each time. Tap any word for its meaning in context and audio. Saved words go into spaced repetition. Paste your own text to grade or simplify it to your level. Free with daily limits; paid Plus. ([iOS](https://apps.apple.com/app/id1551347526) / [Android](https://play.google.com/store/apps/details?id=io.beebl.app))
 
 
 ## Software
